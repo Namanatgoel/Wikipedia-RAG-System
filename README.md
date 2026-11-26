@@ -1,5 +1,5 @@
 # Wikipedia RAG System
-### Production-Grade Retrieval-Augmented Generation over Simple English Wikipedia
+### Hybrid Dense-Sparse RAG Pipeline over Simple English Wikipedia
 
 ---
 
